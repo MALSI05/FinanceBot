@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FinanceBot</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="logo">F</span><div><strong>FinanceBot</strong><small>Личный финансовый помощник</small></div></div><span class="badge">₸ KZT</span></header>
+<p id="syncStatus" role="status"></p>
+<nav id="tabs" aria-label="Разделы">
+<button data-tab="home" class="active">Обзор</button><button data-tab="operations">Операции</button><button data-tab="goals">Цели</button><button data-tab="assistant">Помощник</button><button data-tab="history">История</button><button data-tab="tips">Советы</button>
+</nav>
+<section id="home" class="page">
+<div class="hero"><div class="eyebrow" id="period"></div><div class="balance" id="balance">0 ₸</div><small>Общий остаток</small>
+<div class="totals"><div><small>↗ Доходы</small><b id="income">0 ₸</b></div><div><small>↘ Расходы</small><b id="expense">0 ₸</b></div></div></div>
+<div class="actions"><button class="add" data-kind="income">＋ Доход</button><button class="subtract" data-kind="expense">− Расход</button></div>
+<article><h2>Структура расходов</h2><div id="chart" class="chart"></div><div id="legend"></div></article>
+<article><h2>Последние операции</h2><div id="recent"></div></article>
+</section>
+<section id="operations" class="page" hidden><article><h2>Учёт операций</h2><p>Запиши поступление или расход. Мастер проведёт тебя через три шага.</p><div class="actions"><button class="add" data-kind="income">＋ Доход</button><button class="subtract" data-kind="expense">− Расход</button></div><div id="allOps"></div></article></section>
+<section id="goals" class="page" hidden><article><h2>Финансовые цели</h2><form id="goalForm"><label>Название<input name="name" required maxlength="60" placeholder="Например, ноутбук"></label><label>Целевая сумма, ₸<input name="amount" type="number" min="1" required></label><button>Создать цель</button></form><div id="goalList"></div></article></section>
+<section id="assistant" class="page" hidden><article><h2>Финансовый помощник</h2><p>Спроси о балансе, расходах или целях. Можно выбрать готовый вопрос.</p><div id="suggestions" class="chips"></div><div id="chat" class="chat"></div><form id="chatForm" class="chatForm"><input name="query" required maxlength="200" placeholder="Напиши запрос"><button>Отправить</button></form></article></section>
+<section id="history" class="page" hidden><article><h2>История сообщений</h2><p>Здесь видны сообщения из общего журнала FinanceBot.</p><div id="messageList"></div><button id="clearMessages" class="subtract">Очистить сообщения</button></article></section>
+<section id="tips" class="page" hidden><article><h2>Советы по бюджету</h2><div id="tipText"></div></article><article><h2>План расходов</h2><form id="limitForm"><label>Месячный лимит, ₸<input name="limit" type="number" min="1" required></label><button>Сохранить лимит</button></form><div id="limitStatus"></div></article></section>
+<dialog id="entry"><form id="entryForm"><div class="dialogHead"><h2 id="entryTitle"></h2><button type="button" id="close" class="close">×</button></div>
+<div id="stepLabel" class="eyebrow"></div>
+<div id="step1"><label>Сумма, ₸<input id="amount" type="number" min="1" step="0.01" placeholder="2500"></label></div>
+<div id="step2" hidden><label>Категория<select id="category"></select></label></div>
+<div id="step3" hidden><p id="confirmText"></p></div>
+<div class="actions"><button type="button" id="back" class="subtract">Назад</button><button id="next">Далее</button></div>
+</form></dialog>
+<dialog id="goalDialog"><form id="progressForm"><h2>Пополнить цель</h2><label>Сумма, ₸<input name="amount" type="number" min="1" required></label><div class="actions"><button type="button" id="cancelGoal" class="subtract">Отмена</button><button>Пополнить</button></div></form></dialog>
+<footer>FinanceBot · Учебный проект</footer>
+</main>
+<script src="app.js"></script>
+</body></html>

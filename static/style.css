@@ -1,0 +1,22 @@
+:root{color-scheme:dark;--bg:#0a1020;--panel:#151f35;--line:#293754;--muted:#a6b5d2;--green:#53dfb2;--red:#ff889c;--blue:#849cff;font-family:Inter,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 100% 0,#293e69 0,transparent 42%),var(--bg);color:#f1f5ff;min-height:100vh}
+main{max-width:700px;margin:auto;padding:22px 18px 36px}header,.brand,.totals,.actions,.dialogHead,.row,.chatForm{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{gap:12px}.logo{display:grid;place-items:center;width:45px;height:45px;border-radius:15px;background:linear-gradient(135deg,var(--green),var(--blue));color:#10182c;font-size:27px;font-weight:900;box-shadow:0 5px 22px #53dfb233}
+.brand strong{font-size:22px;letter-spacing:-.7px}small,p{color:var(--muted)}small{display:block;font-size:13px}p{line-height:1.55}.badge{border:1px solid var(--line);border-radius:30px;padding:8px 12px;color:var(--muted);font-size:13px;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;padding:5px;border:1px solid var(--line);border-radius:16px;background:#11192c;margin:20px 0 16px;scrollbar-width:thin}
+button{font:inherit;font-weight:650;cursor:pointer;border:0;border-radius:12px;padding:12px 15px;background:var(--blue);color:#0c1428}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+nav button{flex:1;white-space:nowrap;background:transparent;color:var(--muted);padding:10px 8px;font-size:13px}nav button.active{background:#304261;color:white}
+.hero{padding:24px;border:1px solid #416081;border-radius:25px;background:linear-gradient(120deg,#173f4b,#263b68);box-shadow:0 16px 38px #0003}
+.eyebrow{color:#b0dedc;font-size:11px;letter-spacing:1.8px;font-weight:700}.balance{font-size:clamp(36px,9vw,56px);font-weight:750;letter-spacing:-2px;margin:9px 0 2px}
+.totals{gap:12px;margin-top:20px}.totals div{flex:1;padding:12px;background:#101a3060;border-radius:14px}.totals b{display:block;font-size:19px;margin-top:5px}.totals div:first-child b,.positive{color:var(--green)}.totals div:last-child b,.negative{color:var(--red)}
+.actions{gap:10px;margin:15px 0}.actions button{flex:1}.add{background:var(--green)}.subtract,.secondary{background:#352336;color:#ff9bab;border:1px solid #663849}.secondary{background:#253450;color:#c3d1ff;border-color:var(--line)}
+article{background:var(--panel);border:1px solid var(--line);border-radius:21px;padding:20px;margin:12px 0}h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.chart,.progress{height:13px;border-radius:20px;background:#293653;overflow:hidden;display:flex;margin:12px 0 16px}.chart span,.progress span{height:100%}.progress span{background:var(--green);border-radius:20px}
+.row{gap:12px;padding:12px 0;border-bottom:1px solid var(--line);justify-content:space-between}.row b{text-align:right}.row:last-child{border:0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.empty{color:var(--muted);font-size:14px}.goalCard{padding:15px 0;border-top:1px solid var(--line);margin-top:18px}.goalCard .row{border:0}.goalCard button{font-size:13px}
+label{display:block;color:var(--muted);font-size:14px;margin:12px 0}input,select{display:block;width:100%;margin-top:6px;padding:12px;background:#10182b;border:1px solid var(--line);border-radius:10px;color:white;font:inherit}
+form>button:not(.close){margin-top:8px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.chip{background:#263753;color:#c7d5ff;font-size:12px;padding:8px 10px;border:1px solid var(--line)}
+.chat{display:flex;flex-direction:column;gap:7px;max-height:340px;overflow:auto}.bubble{white-space:pre-wrap;max-width:90%;padding:11px 13px;border-radius:14px;line-height:1.45;font-size:14px}.user{align-self:flex-end;background:#304568}.bot{align-self:flex-start;background:#22334c;color:#d9e5ff}.chatForm{margin-top:12px}.chatForm input{margin:0;min-width:0}.chatForm button{white-space:nowrap}
+dialog{width:min(92vw,390px);background:var(--panel);color:white;border:1px solid var(--line);border-radius:22px;padding:22px}dialog::backdrop{background:#0009}.dialogHead h2{margin:0}.close{background:transparent;color:white;font-size:24px;padding:0 8px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:24px}[hidden]{display:none!important}
+@media(min-width:550px){main{padding:32px 24px}nav button{font-size:15px;padding:11px 12px}.hero{padding:28px}}
